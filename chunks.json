@@ -1,0 +1,26 @@
+[
+  {
+    "id": "video1-frame1",
+    "text": "This is a video about action and drama."
+  },
+  {
+    "id": "video1-frame2",
+    "text": "There are 3 humans in it."
+  },
+  {
+    "id": "video1-frame3",
+    "text": "A car chase begins in this scene."
+  },
+  {
+    "id": "video2-frame1",
+    "text": "A calm nature documentary."
+  },
+  {
+    "id": "video2-frame2",
+    "text": "A lion walks in the savannah."
+  },
+  {
+    "id": "video2-frame3",
+    "text": "A hunter attacked the animals."
+  }
+]
