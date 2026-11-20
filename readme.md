@@ -2,12 +2,12 @@
 # Connect to local LLM in Ollama framework with Python and API 
 ## Friday, 5th December #
 
-All these scripts are connect with API to locall LLMs in Ollama framework.
-It progressed step by step to design and develped complex version.
+All these scripts are connected with the API to local LLMs in the Ollama framework.
+It progressed step by step to design and develop a complex version.
 
 ## Implement:
 
-before run them use should do these stepts:
+Before running them, users should do these steps:
 ---
 1- Install Anaconda 3
 
